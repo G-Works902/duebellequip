@@ -35,7 +35,7 @@
 
   <header>
     <h1><span class="brand">Duebell Equip</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-10-08 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-12-09 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -69,12 +69,17 @@
   <h3>3. ネットワーク・オンラインサービス</h3>
   <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。</p>
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。本アプリが開発者に情報を送ることはありません。</p>
+  <p>≡ メニューの［ヘルプ］→「G-Works のサイト（シリーズのアプリの一覧）」を選んだ場合に限り、開発者の製品紹介サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザで開きます。「Duebell シリーズのアプリ」から姉妹アプリを選んだ場合に限り、その Microsoft Store のページ（Microsoft Store アプリ、開けないときは <code>https://apps.microsoft.com/</code> のページ）を開きます。Store のページを開く URL には、本アプリから開いたことを示す目印 <code>cid=duebellequipapp</code> が付きます。この目印は Microsoft がストアの集客元の集計に使うもので、利用者を識別する情報を含みません。これらの項目は起動時に自動で開くことはなく、本アプリが台帳の内容や設定を送ることもありません。開いた後のページは、それぞれのサイト・Microsoft Store のポリシーに従います。</p>
+
+  <h3>3b. AI 連携（MCP）</h3>
+  <p>本アプリには、AI アシスタント（Claude Desktop など）から台帳を読むための補助プログラム（duebell-equip-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。</p>
+  <p>このプログラムは、本アプリのデータベース（利用者が引数で指定したもの、または本アプリが最後に開いたもの）を<strong>読み取り専用で</strong>開き、AI アシスタントの問い合わせに応じて、機械の一覧・期限・要対応・点検と検査の記録・是正・玉掛け用具の内容を、同じパソコンの中でその AI アシスタントに返します（台帳を書き換えることはなく、編集のロックも取りません）。利用者が AI アシスタントを通じて頼んだときだけ、印刷用 HTML を本アプリの書き出しのフォルダ（<code>ドキュメント\DuebellEquip</code> の下）に書き出します（同じ名前のファイルは上書きしません）。そのため、AI アシスタントへ返す結果には、管理番号・機械の名称・設置場所・担当者・点検者や検査業者の名前・点検の結果・是正の内容・費用が含まれることがあります。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。AI アシスタントに何を渡すかは、利用者（会社）の判断によります。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
 
   <h3>5. 書き出し機能について</h3>
-  <p>CSV・印刷用 HTML への書き出しは、利用者が明示的に操作したときにのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ）です。本アプリが外部へ送信することはありません。</p>
+  <p>CSV・印刷用 HTML への書き出しは、利用者が明示的に操作したとき（AI 連携では、利用者が AI アシスタントを通じて頼んだとき）にのみ実行され、書き出し先は利用者が指定した場所（印刷用 HTML は一時フォルダ）です。本アプリが外部へ送信することはありません。</p>
 
   <h3>6. データの保存期間と削除</h3>
   <p>データは、利用者が削除するまで保存されます。本アプリをアンインストールしても、業務データを失わないようデータベースとバックアップ（「ドキュメント」の <code>DuebellEquip</code> フォルダ。添付ファイルを含む）は残ります。設定ファイルはアンインストール時に削除されます。完全に消去するには、「ドキュメント」の <code>DuebellEquip</code> フォルダ（および利用者が指定した保存場所）を削除してください。</p>
@@ -125,12 +130,17 @@
   <h3>3. Network and online services</h3>
   <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts.</p>
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies to that. The App itself never sends information to the developer.</p>
+  <p>Only when you choose Help → "G-Works website (all our apps)" in the ≡ menu, the App opens the developer's product site (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Only when you choose a sister app under "Duebell series apps", the App opens its Microsoft Store page (in the Microsoft Store app, or at <code>https://apps.microsoft.com/</code> if the Store app cannot open). The Store link carries the tag <code>cid=duebellequipapp</code> showing that it was opened from this App; Microsoft uses it to count where Store visits come from, and it contains nothing that identifies you. These items never open automatically at startup, and the App sends none of your ledger or settings. Pages opened this way are governed by the policies of that site or Microsoft Store.</p>
+
+  <h3>3b. AI connection (MCP)</h3>
+  <p>The App includes a helper program (duebell-equip-mcp.exe) that lets AI assistants such as Claude Desktop read the ledger. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself does not connect to the internet and sends nothing to anyone, G-Works included.</p>
+  <p>The helper opens the App's database (the one given in its arguments, or the one the App opened last) <strong>read-only</strong> and, when the AI assistant asks, returns the machines, due dates, items needing attention, check and inspection records, corrective actions and lifting gear to that assistant on the same PC (it never changes the ledger and never takes the edit lock). Only when you ask through the AI assistant, it writes printable HTML into the App's export folder (under <code>Documents\DuebellEquip</code>; an existing file is never overwritten). The results returned to the AI assistant may therefore include management numbers, machine names, locations, persons in charge, the names of inspectors and inspection companies, check results, corrective actions and costs. <strong>The AI assistant may send your conversation and the results it receives to its provider's servers (Anthropic for Claude), where they are handled under that provider's terms.</strong> G-Works receives none of it. What to give an AI assistant is your (your company's) decision.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
 
   <h3>5. Export features</h3>
-  <p>Export to CSV and printable HTML runs only when you ask for it, and writes to the location you choose (printable HTML goes to the temporary folder). The App never transmits anything.</p>
+  <p>Export to CSV and printable HTML runs only when you ask for it (through the AI assistant, for the AI connection), and writes to the location you choose (printable HTML goes to the temporary folder). The App never transmits anything.</p>
 
   <h3>6. Retention and deletion</h3>
   <p>Data is kept until you delete it. Uninstalling the App leaves the database and backups (the <code>DuebellEquip</code> folder in Documents, attachments included) in place so that business data is not lost; the settings file is removed with the App. To remove everything, delete the <code>DuebellEquip</code> folder in Documents (and any other location you chose for the database).</p>
